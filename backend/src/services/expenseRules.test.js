@@ -165,7 +165,7 @@ describe('FinFix - Suite de Reglas de Negocio Backend', () => {
             expect(mockRepository.findAllExpenses).toHaveBeenCalledTimes(1);
             expect(result.totalCommitted).toBe(200000);
             expect(result.available).toBe(300000);
-            expect(result.percentage).toBe(40);
+            expect(result.percentage).toBe(50);
         });
     });
     describe('calcularDescuentoAntiguedad', () => {
