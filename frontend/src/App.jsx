@@ -528,7 +528,7 @@ export default function App() {
               FinFix
               <span className="period-pill">{data?.currentPeriodName || currentPeriodLabel}</span>
             </h1>
-            <p>Control de Gastos Mensuales: sabé qué pagás y cuándo vence · v10</p>
+            <p>Control de Gastos Mensuales: sabé qué pagás y cuándo vence</p>
           </div>
         </div>
 
